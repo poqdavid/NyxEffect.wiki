@@ -15,7 +15,7 @@
 						"relatedlocation": false,
 						"relatedrotation": false,
 						"cleartime": 3000,
-						"data": "minecraft:redstone_dust;Color{red=0, green=128, blue=0}"
+						"data": "sponge:redstone_dust;Color{red=0, green=128, blue=0}"
 					},
 					"Vector3d": {
 						"x": 0.0,
@@ -30,7 +30,7 @@
 						"relatedlocation": false,
 						"relatedrotation": false,
 						"cleartime": 3000,
-						"data": "minecraft:redstone_dust;Color{red=0, green=0, blue=255}"
+						"data": "sponge:redstone_dust;Color{red=0, green=0, blue=255}"
 					},
 					"Vector3d": {
 						"x": 0.0,
@@ -45,7 +45,7 @@
 						"relatedlocation": false,
 						"relatedrotation": false,
 						"cleartime": 3000,
-						"data": "minecraft:redstone_dust;Color{red=255, green=0, blue=0}"
+						"data": "sponge:redstone_dust;Color{red=255, green=0, blue=0}"
 					},
 					"Vector3d": {
 						"x": 0.0,
@@ -60,7 +60,7 @@
 						"relatedlocation": false,
 						"relatedrotation": false,
 						"cleartime": 3000,
-						"data": "minecraft:redstone_dust;Color{red=139, green=0, blue=139}"
+						"data": "sponge:redstone_dust;Color{red=139, green=0, blue=139}"
 					},
 					"Vector3d": {
 						"x": 0.0,
@@ -75,7 +75,7 @@
 						"relatedlocation": false,
 						"relatedrotation": false,
 						"cleartime": 3000,
-						"data": "minecraft:redstone_dust;Color{red=0, green=255, blue=0}"
+						"data": "sponge:redstone_dust;Color{red=0, green=255, blue=0}"
 					},
 					"Vector3d": {
 						"x": 0.0,
@@ -99,7 +99,7 @@
 						"relatedlocation": false,
 						"relatedrotation": false,
 						"cleartime": 3000,
-						"data": "minecraft:mobspawner_flames"
+						"data": "sponge:mobspawner_flames"
 					},
 					"Vector3d": {
 						"x": 0.0,
@@ -123,7 +123,7 @@
 						"relatedlocation": false,
 						"relatedrotation": false,
 						"cleartime": 3000,
-						"data": "minecraft:instant_spell"
+						"data": "sponge:instant_spell"
 					},
 					"Vector3d": {
 						"x": 0.0,
@@ -147,7 +147,7 @@
 						"relatedlocation": false,
 						"relatedrotation": false,
 						"cleartime": 3000,
-						"data": "minecraft:smoke"
+						"data": "sponge:smoke"
 					},
 					"Vector3d": {
 						"x": 0.0,
@@ -171,7 +171,7 @@
 						"relatedlocation": false,
 						"relatedrotation": false,
 						"cleartime": 3000,
-						"data": "minecraft:heart"
+						"data": "sponge:heart"
 					},
 					"Vector3d": {
 						"x": 0.0,
@@ -195,7 +195,7 @@
 						"relatedlocation": false,
 						"relatedrotation": false,
 						"cleartime": 3000,
-						"data": "minecraft:ender_teleport"
+						"data": "sponge:ender_teleport"
 					},
 					"Vector3d": {
 						"x": 0.0,
@@ -219,7 +219,7 @@
 						"relatedlocation": false,
 						"relatedrotation": false,
 						"cleartime": 3000,
-						"data": "minecraft:witch_spell"
+						"data": "sponge:witch_spell"
 					},
 					"Vector3d": {
 						"x": 0.0,
