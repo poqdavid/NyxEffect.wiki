@@ -236,3 +236,60 @@
 ### Forge
 
 ### Pixelmon
+
+[
+	{
+		"EffectsData": {
+			"name": "Pixelmon",
+			"id": "pixelmon",
+			"interval": 500,
+			"ParticleDataList": [
+				{
+					"ParticlesEffect": {
+						"type": "Particle",
+						"event": "always",
+						"relatedlocation": true,
+						"relatedrotation": true,
+						"cleartime": 3000,
+						"data": "pixelmon:shiny;PixelmonOptions{motionx=0,motiony=0,motionz=0,floatsize=1}"
+					},
+					"Vector3d": {
+						"x": -1,
+						"y": 2,
+						"z": 0
+					}
+				},
+				{
+					"ParticlesEffect": {
+						"type": "Particle",
+						"event": "always",
+						"relatedlocation": true,
+						"relatedrotation": true,
+						"cleartime": 3000,
+						"data": "pixelmon:bluemagic;PixelmonOptions{motionx=0,motiony=0,motionz=0,floatsize=1}"
+					},
+					"Vector3d": {
+						"x": -2,
+						"y": 2,
+						"z": 0
+					}
+				},
+				{
+					"ParticlesEffect": {
+						"type": "Particle",
+						"event": "always",
+						"relatedlocation": true,
+						"relatedrotation": true,
+						"cleartime": 3000,
+						"data": "pixelmon:electric;PixelmonOptions{motionx=0,motiony=0,motionz=0,floatsize=1};ElectricOptions{age=1,parent=true,pitch=1.0,yaw=1.0,velocity=1.0,innaccuracy=1.0,r=238.0,g=75.0,b=43.0,a=1.0}"
+					},
+					"Vector3d": {
+						"x": -3,
+						"y": 2,
+						"z": 0
+					}
+				}
+			]
+		}
+	}
+]
