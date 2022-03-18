@@ -237,6 +237,7 @@
 
 ### Pixelmon
 
+```json
 [
 	{
 		"EffectsData": {
@@ -293,3 +294,4 @@
 		}
 	}
 ]
+```
