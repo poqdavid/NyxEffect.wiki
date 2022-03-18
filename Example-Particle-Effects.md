@@ -235,7 +235,7 @@
 
 ### Forge
 
-```
+```json
 [
 	{
 		"EffectsData": {
