@@ -235,6 +235,65 @@
 
 ### Forge
 
+```
+[
+	{
+		"EffectsData": {
+			"name": "Forge",
+			"id": "forge",
+			"interval": 500,
+			"ParticleDataList": [
+				{
+					"ParticlesEffect": {
+						"type": "Particle",
+						"event": "always",
+						"relatedlocation": true,
+						"relatedrotation": true,
+						"cleartime": 3000,
+						"data": "minecraft:fireworksSpark;offset{x=0.0,y=0.0,z=0.0}"
+					},
+					"Vector3d": {
+						"x": 0.0,
+						"y": 1,
+						"z": -1.5
+					}
+				},
+				{
+					"ParticlesEffect": {
+						"type": "Particle",
+						"event": "always",
+						"relatedlocation": true,
+						"relatedrotation": true,
+						"cleartime": 3000,
+						"data": "minecraft:fireworksSpark;offset{x=0.0,y=0.0,z=0.0}"
+					},
+					"Vector3d": {
+						"x": 0.0,
+						"y": 2,
+						"z": -1.5
+					}
+				},
+				{
+					"ParticlesEffect": {
+						"type": "Particle",
+						"event": "always",
+						"relatedlocation": true,
+						"relatedrotation": true,
+						"cleartime": 3000,
+						"data": "minecraft:fireworksSpark;offset{x=0.0,y=0.0,z=0.0}"
+					},
+					"Vector3d": {
+						"x": 0.0,
+						"y": 3,
+						"z": -1.5
+					}
+				}
+			]
+		}
+	}
+]
+```
+
 ### Pixelmon
 
 ```json
